@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>On Now</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="ptr" class="ptr" aria-hidden="true"><span class="ptr-icon">↓</span><span class="ptr-text">Pull to refresh</span></div>
+
+  <header class="top">
+    <div class="brand">
+      <h1>On Now</h1>
+      <button id="refresh" class="refresh" type="button" aria-label="Refresh">
+        <span id="updated">Loading…</span>
+      </button>
+    </div>
+    <nav id="chips" class="chips" aria-label="Filter by sport"></nav>
+  </header>
+
+  <main id="main">
+    <div id="banner" class="banner" hidden></div>
+
+    <section id="live-sec" class="sec">
+      <h2><span class="dot"></span>Live now <span class="count" id="live-count"></span></h2>
+      <div id="live" class="list"></div>
+    </section>
+
+    <section id="soon-sec" class="sec">
+      <h2>Starting soon <span class="sub">next 3 hours</span> <span class="count" id="soon-count"></span></h2>
+      <div id="soon" class="list"></div>
+    </section>
+
+    <section id="later-sec" class="sec">
+      <h2>Later today <span class="count" id="later-count"></span></h2>
+      <div id="later" class="list"></div>
+    </section>
+
+    <details id="final-sec" class="sec finals">
+      <summary><h2>Finals <span class="count" id="final-count"></span></h2></summary>
+      <div id="final" class="list"></div>
+    </details>
+
+    <p class="foot">Times in Eastern. Data from ESPN, refreshed every minute.</p>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

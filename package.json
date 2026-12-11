@@ -1,0 +1,16 @@
+{
+  "name": "on-now",
+  "version": "1.0.0",
+  "description": "What sports are live right now, what starts soon, and where to watch.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}
